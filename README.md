@@ -29,6 +29,7 @@ Exercícios da [track de JavaScript do Exercism](https://exercism.org/tracks/jav
 | [pascals-triangle](exercism/javascript/pascals-triangle) | Arrays aninhados | ✅ |
 | [anagram](exercism/javascript/anagram) | Strings, `sort`, `filter` | ✅ |
 | [camicia](exercism/javascript/camicia) | Simulação com estado e ciclos | ✅ |
+| [raindrops](exercism/javascript/raindrops) | Resto da divisão e construção de strings | ✅ |
 
 ### Como testar
 
