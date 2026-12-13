@@ -2,24 +2,78 @@
 
 Mini-projetos em **JavaScript puro** (sem frameworks) para aprender a linguagem passo a passo — do DOM e eventos até `fetch` e `async/await`.
 
-Cada projeto está na sua própria pasta e tem uma demo a correr no GitHub Pages.
+O percurso tem três partes:
 
-## Projetos
+1. **Exercism** — exercícios curtos com testes para dominar a sintaxe.
+2. **JavaScript30** — projetos guiados no browser para aprender o DOM e as APIs do JS.
+3. **Mini-projetos próprios** — feitos de raiz, cada um com demo no GitHub Pages.
 
-| #  | Projeto | O que treina | Demo |
-|----|---------|--------------|------|
-| 01 | Calculadora | DOM, eventos de clique, condicionais | — |
-| 02 | Adivinha o número / Pedra-papel-tesoura | `Math.random`, funções, estado | — |
-| 03 | Lista de tarefas | Arrays, `map`/`filter`, `localStorage` | — |
-| 04 | Quiz | Arrays de objetos, iteração, pontuação | — |
-| 05 | Temporizador Pomodoro | `setInterval`, `setTimeout` | — |
-| 06 | App de meteorologia | `fetch`, `async/await`, JSON, erros | — |
-| 07 | Jogo do galo / Snake | Lógica de jogo, eventos de teclado | — |
+**Legenda:** ✅ Feito · 🔜 Por fazer
 
-## Como correr
+## 1. Exercism
 
-Abre o `index.html` de qualquer pasta no browser, ou usa a demo no link da tabela.
+Exercícios da [track de JavaScript do Exercism](https://exercism.org/tracks/javascript), em [`exercism/javascript/`](exercism/javascript).
+
+| Exercício | O que treina | Estado |
+|-----------|--------------|--------|
+| [lasagna](exercism/javascript/lasagna) | Funções, constantes | ✅ |
+| [freelancer-rates](exercism/javascript/freelancer-rates) | Números e aritmética | ✅ |
+| [annalyns-infiltration](exercism/javascript/annalyns-infiltration) | Booleanos | ✅ |
+| [line-up](exercism/javascript/line-up) | Template strings | ✅ |
+| [elyses-enchantments](exercism/javascript/elyses-enchantments) | Arrays | ✅ |
+| [vehicle-purchase](exercism/javascript/vehicle-purchase) | Condicionais e comparações | ✅ |
+| [poetry-club-door-policy](exercism/javascript/poetry-club-door-policy) | Métodos de strings | ✅ |
+| [bird-watcher](exercism/javascript/bird-watcher) | Ciclos `for` | ✅ |
+| [mixed-juices](exercism/javascript/mixed-juices) | `while` e `switch` | ✅ |
+| [leap](exercism/javascript/leap) | Lógica booleana | ✅ |
+| [pascals-triangle](exercism/javascript/pascals-triangle) | Arrays aninhados | ✅ |
+| [anagram](exercism/javascript/anagram) | Strings, `sort`, `filter` | ✅ |
+| [camicia](exercism/javascript/camicia) | Simulação com estado e ciclos | ✅ |
+
+### Como testar
+
+```bash
+cd exercism/javascript/<exercício>
+npm install
+npm test
+```
+
+## 2. JavaScript30
+
+Seleção de projetos do [JavaScript30](https://javascript30.com), focada na linguagem e no DOM.
+
+| Dia | Projeto | O que treina | Estado |
+|-----|---------|--------------|--------|
+| 01 | Drum Kit | Eventos de teclado, `querySelector` | 🔜 |
+| 02 | JS + CSS Clock | `Date`, `setInterval`, estilos | 🔜 |
+| 04 | Array Cardio 1 | `map`, `filter`, `sort`, `reduce` | 🔜 |
+| 07 | Array Cardio 2 | `some`, `every`, `find`, `findIndex` | 🔜 |
+| 09 | Dev Tools Domination | Debug com a consola | 🔜 |
+| 14 | References vs Copying | Referências de objetos e arrays | 🔜 |
+| 06 | Type Ahead | `fetch`, filtros, regex | 🔜 |
+| 10 | Hold Shift and Check Checkboxes | Lógica com estado | 🔜 |
+| 15 | LocalStorage | `localStorage`, event delegation | 🔜 |
+| 18 | Adding Up Times with Reduce | `reduce` | 🔜 |
+| 25 | Event Capture & Bubbling | Propagação de eventos | 🔜 |
+| 29 | Countdown Timer | Temporizadores | 🔜 |
+| 30 | Whack-a-Mole *(extra)* | Junta tudo num mini-jogo | 🔜 |
+
+## 3. Mini-projetos próprios
+
+Feitos de raiz, sem tutorial.
+
+| #  | Projeto | O que treina | Demo | Estado |
+|----|---------|--------------|------|--------|
+| 01 | Calculadora | DOM, eventos de clique, condicionais | — | 🔜 |
+| 02 | Adivinha o número / Pedra-papel-tesoura | `Math.random`, funções, estado | — | 🔜 |
+| 03 | Lista de tarefas | Arrays, `map`/`filter`, `localStorage` | — | 🔜 |
+| 04 | Quiz | Arrays de objetos, iteração, pontuação | — | 🔜 |
+| 05 | Temporizador Pomodoro | `setInterval`, `setTimeout` | — | 🔜 |
+| 06 | App de meteorologia | `fetch`, `async/await`, JSON, erros | — | 🔜 |
+| 07 | Jogo do galo / Snake | Lógica de jogo, eventos de teclado | — | 🔜 |
+
+Os projetos do browser abrem-se pelo `index.html` de cada pasta, ou pela demo no link da tabela.
 
 ## Tecnologias
 
-HTML · CSS · JavaScript (ES6+)
+HTML · CSS · JavaScript (ES6+) · Jest (testes do Exercism)
