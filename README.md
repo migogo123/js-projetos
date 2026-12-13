@@ -30,6 +30,7 @@ Exercícios da [track de JavaScript do Exercism](https://exercism.org/tracks/jav
 | [anagram](exercism/javascript/anagram) | Strings, `sort`, `filter` | ✅ |
 | [camicia](exercism/javascript/camicia) | Simulação com estado e ciclos | ✅ |
 | [raindrops](exercism/javascript/raindrops) | Resto da divisão e construção de strings | ✅ |
+| [matching-brackets](exercism/javascript/matching-brackets) | Pilha (stack) com `push` e `pop` | ✅ |
 
 ### Como testar
 
