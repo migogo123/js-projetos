@@ -32,6 +32,7 @@ Exercícios da [track de JavaScript do Exercism](https://exercism.org/tracks/jav
 | [raindrops](exercism/javascript/raindrops) | Resto da divisão e construção de strings | ✅ |
 | [matching-brackets](exercism/javascript/matching-brackets) | Pilha (stack) com `push` e `pop` | ✅ |
 | [twelve-days](exercism/javascript/twelve-days) | Ciclos aninhados, `switch`, parâmetros com valor por omissão | ✅ |
+| [gigasecond](exercism/javascript/gigasecond) | Datas com `Date` e `getTime` | ✅ |
 
 ### Como testar
 
