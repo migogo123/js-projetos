@@ -33,6 +33,7 @@ Exercícios da [track de JavaScript do Exercism](https://exercism.org/tracks/jav
 | [matching-brackets](exercism/javascript/matching-brackets) | Pilha (stack) com `push` e `pop` | ✅ |
 | [twelve-days](exercism/javascript/twelve-days) | Ciclos aninhados, `switch`, parâmetros com valor por omissão | ✅ |
 | [gigasecond](exercism/javascript/gigasecond) | Datas com `Date` e `getTime` | ✅ |
+| [nth-prime](exercism/javascript/nth-prime) | Números primos, ciclos `while` e erros com `throw` | ✅ |
 
 ### Como testar
 
