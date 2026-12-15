@@ -34,6 +34,7 @@ Exercícios da [track de JavaScript do Exercism](https://exercism.org/tracks/jav
 | [twelve-days](exercism/javascript/twelve-days) | Ciclos aninhados, `switch`, parâmetros com valor por omissão | ✅ |
 | [gigasecond](exercism/javascript/gigasecond) | Datas com `Date` e `getTime` | ✅ |
 | [nth-prime](exercism/javascript/nth-prime) | Números primos, ciclos `while` e erros com `throw` | ✅ |
+| [high-score-board](exercism/javascript/high-score-board) | Objetos: adicionar, apagar e percorrer chaves com `for...in` | ✅ |
 
 ### Como testar
 
