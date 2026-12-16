@@ -37,6 +37,7 @@ Exercícios da [track de JavaScript do Exercism](https://exercism.org/tracks/jav
 | [high-score-board](exercism/javascript/high-score-board) | Objetos: adicionar, apagar e percorrer chaves com `for...in` | ✅ |
 | [rotational-cipher](exercism/javascript/rotational-cipher) | Códigos de caracteres com `charCodeAt` e `fromCharCode`, regex | ✅ |
 | [isbn-verifier](exercism/javascript/isbn-verifier) | Validar strings com regex, ciclo `for...of` e somas com pesos | ✅ |
+| [roman-numerals](exercism/javascript/roman-numerals) | Arrays de pares com destructuring, `for...of` e `while` | ✅ |
 
 ### Como testar
 
