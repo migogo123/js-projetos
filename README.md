@@ -36,6 +36,7 @@ Exercícios da [track de JavaScript do Exercism](https://exercism.org/tracks/jav
 | [nth-prime](exercism/javascript/nth-prime) | Números primos, ciclos `while` e erros com `throw` | ✅ |
 | [high-score-board](exercism/javascript/high-score-board) | Objetos: adicionar, apagar e percorrer chaves com `for...in` | ✅ |
 | [rotational-cipher](exercism/javascript/rotational-cipher) | Códigos de caracteres com `charCodeAt` e `fromCharCode`, regex | ✅ |
+| [isbn-verifier](exercism/javascript/isbn-verifier) | Validar strings com regex, ciclo `for...of` e somas com pesos | ✅ |
 
 ### Como testar
 
