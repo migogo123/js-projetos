@@ -38,6 +38,7 @@ Exercícios da [track de JavaScript do Exercism](https://exercism.org/tracks/jav
 | [rotational-cipher](exercism/javascript/rotational-cipher) | Códigos de caracteres com `charCodeAt` e `fromCharCode`, regex | ✅ |
 | [isbn-verifier](exercism/javascript/isbn-verifier) | Validar strings com regex, ciclo `for...of` e somas com pesos | ✅ |
 | [roman-numerals](exercism/javascript/roman-numerals) | Arrays de pares com destructuring, `for...of` e `while` | ✅ |
+| [saddle-points](exercism/javascript/saddle-points) | Matrizes: percorrer linhas e colunas com `map`, `Math.max` e `Math.min` com spread | ✅ |
 
 ### Como testar
 
