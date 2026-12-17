@@ -33,7 +33,7 @@ export function revokeTicket(visitor) {
  */
 export function ticketStatus(tickets, ticketId) {
   if(tickets[ticketId]===undefined)return 'unknown ticket id';
-  return ticketId && tickets[ticketId]!==null ? `sold to ${tickets[ticketId]}` : 'not sold';
+  return tickets[ticketId]!==null ? `sold to ${tickets[ticketId]}` : 'not sold';
 }
 
 /**
@@ -45,7 +45,7 @@ export function ticketStatus(tickets, ticketId) {
  * @returns {string} ticket status
  */
 export function simpleTicketStatus(tickets, ticketId) {
-  return tickets[ticketId]!==undefined && tickets[ticketId]!==null ? tickets[ticketId] : 'invalid ticket !!!';
+  return tickets[ticketId]?? 'invalid ticket !!!';
 }
 
 /**
