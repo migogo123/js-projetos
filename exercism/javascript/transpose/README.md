@@ -1,0 +1,85 @@
+# Transposição
+
+Bem-vindo ao Transposição no percurso JavaScript do Exercism.
+Se precisares de ajuda para correr os testes ou para submeter o teu código, consulta o `HELP.md`.
+
+## Instructions
+
+Dado um texto de entrada, devolve-o transposto.
+
+De forma aproximada, a transposta de uma matriz:
+
+```text
+ABC
+DEF
+```
+
+é dada por:
+
+```text
+AD
+BE
+CF
+```
+
+As linhas tornam-se colunas e as colunas tornam-se linhas.
+Vê [transposta][transpose].
+
+Se a entrada tiver linhas de comprimentos diferentes, isto resolve-se da seguinte forma:
+
+- Preenche com espaços à esquerda.
+- Não preenchas com espaços à direita.
+
+Por isso, ao transpor esta matriz:
+
+```text
+ABC
+DE
+```
+
+obtém-se:
+
+```text
+AD
+BE
+C
+```
+
+E ao transpor:
+
+```text
+AB
+DEF
+```
+
+obtém-se:
+
+```text
+AD
+BE
+ F
+```
+
+Em geral, todos os carateres da entrada também devem estar presentes na saída transposta.
+Isto significa que, se os espaços forem os únicos carateres das linhas mais abaixo de uma coluna do texto de entrada, a linha correspondente da saída deve conter esses espaços nas suas colunas mais à direita.
+
+[transpose]: https://en.wikipedia.org/wiki/Transpose
+
+## Source
+
+### Created by
+
+- @RobinCsl
+
+### Contributed to by
+
+- @ankorGH
+- @matthewmorgan
+- @rchavarria
+- @SleeplessByte
+- @tejasbubane
+- @xarxziux
+
+### Based on
+
+Reddit r/dailyprogrammer challenge #270 [Easy]. - https://web.archive.org/web/20230630051421/https://old.reddit.com/r/dailyprogrammer/comments/4msu2x/challenge_270_easy_transpose_the_input_text/

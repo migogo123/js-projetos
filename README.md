@@ -39,6 +39,7 @@ Exercícios da [track de JavaScript do Exercism](https://exercism.org/tracks/jav
 | [isbn-verifier](exercism/javascript/isbn-verifier) | Validar strings com regex, ciclo `for...of` e somas com pesos | ✅ |
 | [roman-numerals](exercism/javascript/roman-numerals) | Arrays de pares com destructuring, `for...of` e `while` | ✅ |
 | [saddle-points](exercism/javascript/saddle-points) | Matrizes: percorrer linhas e colunas com `map`, `Math.max` e `Math.min` com spread | ✅ |
+| [transpose](exercism/javascript/transpose) | Matrizes de strings: `padEnd`, `unshift` e percorrer colunas | ✅ |
 
 ### Como testar
 
