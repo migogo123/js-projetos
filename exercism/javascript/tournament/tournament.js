@@ -71,7 +71,6 @@ export const tournamentTally = (string) => {
   const teste=Object.entries(teams);
 
   teste.sort(sortTeams);
-  console.log(teste);
 
   teams=Object.fromEntries(teste);
   for(let equipa in teams){
