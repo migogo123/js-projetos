@@ -41,6 +41,7 @@ Exercícios da [track de JavaScript do Exercism](https://exercism.org/tracks/jav
 | [saddle-points](exercism/javascript/saddle-points) | Matrizes: percorrer linhas e colunas com `map`, `Math.max` e `Math.min` com spread | ✅ |
 | [transpose](exercism/javascript/transpose) | Matrizes de strings: `padEnd`, `unshift` e percorrer colunas | ✅ |
 | [amusement-park](exercism/javascript/amusement-park) | Objetos, `null` vs `undefined` e optional chaining `?.` | ✅ |
+| [tournament](exercism/javascript/tournament) | Objetos como tabela de dados, `split`, `switch`, `sort` com desempate e `padStart` | ✅ |
 
 ### Como testar
 
