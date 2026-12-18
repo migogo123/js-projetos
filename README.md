@@ -43,6 +43,7 @@ Exercícios da [track de JavaScript do Exercism](https://exercism.org/tracks/jav
 | [amusement-park](exercism/javascript/amusement-park) | Objetos, `null` vs `undefined` e optional chaining `?.` | ✅ |
 | [tournament](exercism/javascript/tournament) | Objetos como tabela de dados, `split`, `switch`, `sort` com desempate e `padStart` | ✅ |
 | [lucky-numbers](exercism/javascript/lucky-numbers) | Conversão de tipos com `Number` e `String`, valores truthy e falsy | ✅ |
+| [lasagna-master](exercism/javascript/lasagna-master) | Parâmetros com valor por omissão, `for...of`, `for...in` e copiar objetos com `structuredClone` | ✅ |
 
 ### Como testar
 
