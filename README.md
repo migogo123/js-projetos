@@ -42,6 +42,7 @@ Exercícios da [track de JavaScript do Exercism](https://exercism.org/tracks/jav
 | [transpose](exercism/javascript/transpose) | Matrizes de strings: `padEnd`, `unshift` e percorrer colunas | ✅ |
 | [amusement-park](exercism/javascript/amusement-park) | Objetos, `null` vs `undefined` e optional chaining `?.` | ✅ |
 | [tournament](exercism/javascript/tournament) | Objetos como tabela de dados, `split`, `switch`, `sort` com desempate e `padStart` | ✅ |
+| [lucky-numbers](exercism/javascript/lucky-numbers) | Conversão de tipos com `Number` e `String`, valores truthy e falsy | ✅ |
 
 ### Como testar
 
