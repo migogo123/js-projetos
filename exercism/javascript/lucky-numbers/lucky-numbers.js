@@ -21,7 +21,6 @@ export function twoSum(array1, array2) {
  */
 export function luckyNumber(value) {
   let inverted=String(value).split('').reverse().join('');
-  console.log(inverted);
   return String(value)===inverted;
 }
 
