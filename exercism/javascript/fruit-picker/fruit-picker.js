@@ -33,7 +33,7 @@ export function onError() {
  * @return void
  */
 export function orderFromGrocer(query, onSuccessCallback, onErrorCallback) {
-  order(query,onSuccess,onError);
+  order(query,onSuccessCallback,onErrorCallback);
 }
 
 /**
