@@ -4,7 +4,6 @@
 // the @ts-check directive. It will give you helpful autocompletion when
 // implementing this exercise.
 
-import { resourceUsage } from "node:process";
 
 /**
  * @typedef {function (number, number): [number, number]} CallbackType
