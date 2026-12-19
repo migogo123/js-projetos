@@ -45,6 +45,7 @@ Exercícios da [track de JavaScript do Exercism](https://exercism.org/tracks/jav
 | [lucky-numbers](exercism/javascript/lucky-numbers) | Conversão de tipos com `Number` e `String`, valores truthy e falsy | ✅ |
 | [lasagna-master](exercism/javascript/lasagna-master) | Parâmetros com valor por omissão, `for...of`, `for...in` e copiar objetos com `structuredClone` | ✅ |
 | [elyses-destructured-enchantments](exercism/javascript/elyses-destructured-enchantments) | Destructuring de arrays e objetos, trocar valores e mudar nomes | ✅ |
+| [fruit-picker](exercism/javascript/fruit-picker) | Callbacks: passar funções como argumentos e `import`/`export` | ✅ |
 
 ### Como testar
 
