@@ -47,6 +47,7 @@ Exercícios da [track de JavaScript do Exercism](https://exercism.org/tracks/jav
 | [elyses-destructured-enchantments](exercism/javascript/elyses-destructured-enchantments) | Destructuring de arrays e objetos, trocar valores e mudar nomes | ✅ |
 | [fruit-picker](exercism/javascript/fruit-picker) | Callbacks: passar funções como argumentos e `import`/`export` | ✅ |
 | [coordinate-transformation](exercism/javascript/coordinate-transformation) | Closures: funções que devolvem funções, composição e memoização | ✅ |
+| [elyses-looping-enchantments](exercism/javascript/elyses-looping-enchantments) | Percorrer arrays com `forEach` e `for...of` | ✅ |
 
 ### Como testar
 
